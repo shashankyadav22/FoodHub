@@ -124,9 +124,9 @@ export const footerSectionContent = [
 ];
 
 export const copyrightSectionContent = {
-  year: "2025",
-  owner: "Mahmud Alam",
-  ownerUrl: "https://mahmudalam.com/",
+  year: "2026",
+  owner: "Shashank Yadav",
+  ownerUrl: "https://github.com/shashankyadav22",
   reserveText: "All Rights Reserved",
   links: [
     { text: "About Us", path: "/" },
